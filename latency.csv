@@ -1,0 +1,4 @@
+setup,lat_mean,lat_median,lat_p95,new_tokens,tok_per_s,infer_peak_gb
+fewshot,2.215,1.423,4.825,47.2,21.309,3.249
+lora_r32,6.289,6.6,7.164,96.0,15.264,3.064
+qlora_r32,7.601,7.995,8.807,98.35,12.939,2.754

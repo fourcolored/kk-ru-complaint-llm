@@ -1,0 +1,405 @@
+valid_json,language,acc,pred_product,pred_problem_type,pred_customer_request,pred_language,ok_product,ok_problem_type,ok_customer_request,ok_language,output
+True,kk,0.5,other,poor_quality,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына кешіктірілгені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,other,late,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Сәйкес кешігу өкініштіңіз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,1.0,health_beauty,poor_quality,,ru,1,1,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам очень жаль, что качество продукта не соответствует ожиданиям. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.75,health_beauty,other,,mixed,1,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""mixed""}
+Құрметті сатып алушы! Шампунейң үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.5,other,damaged,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тағымдағыңыздың сапасына көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тураға жұмысына кешірім сұраймыз. Пікіріңізді ескереміз, тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,other,damaged,,mixed,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың сапасының жұқаға үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,accessories,damaged,,mixed,1,0,1,1,"{""product"": ""accessories"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Създайите желаемый товар и напиши нам номер заказа, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,appliances,damaged,,mixed,0,1,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың сөмкені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,1.0,electronics,late,,kk,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Таразының қатысты кешігуіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың қатысты көңіліңіз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,appliances,poor_quality,,kk,1,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Құрметті сатып алушы! Көргеңізден кітапшының қатысты шаңызды үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.25,appliances,poor_quality,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Сынылған құрылғының қалғағы үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,kids_goods,damaged,,mixed,0,1,1,1,"{""product"": ""kids_goods"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Құрметті сатып алушы! Тауардың қатысты көңіліңізден кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.75,appliances,damaged,,kk,1,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жұмысқа қатысты көрсеткені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,other,wrong_item,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Күн сапасының бәрі кешігуіне қатысты шағымыңызды қолдануды тоқтатып, тапсырыс нөмірі мен суретін жіберсеңіз болады. Бұл дегені қарастыруға үшін кешірім сұраймыз."
+True,ru,0.75,kids_goods,poor_quality,,ru,1,0,1,1,"{""product"": ""kids_goods"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что качество деталей и структуры изделия вас не удовлетворили. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.25,appliances,poor_quality,,kk,0,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сатып алдарына қатысты шағымыңызды үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.75,appliances,other,,kk,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың қатысты көрсетіп сұраймыз, жағдайды тексереміз. Пікіріңізді ескереміз."
+True,mixed,0.25,other,poor_quality,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың артындағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,clothing_shoes,poor_quality,,ru,0,0,1,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что вы получили браки на очках. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,mixed,0.25,other,damaged,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың күркен көңіліңізден кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың кеш келмегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,other,wrong_item,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Бетінің бұртықтығы үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,appliances,damaged,,ru,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что ножки вашего стула не прикрепились к стульям. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.75,other,damaged,,kk,1,1,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жөрену қатысты шағымының кешіктірілгені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,clothing_shoes,other,,kk,0,0,1,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты кешігуіне үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,other,wrong_item,,kk,1,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасының әкелме және көңілдіңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.75,other,missing_part,,mixed,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""missing_part"", ""customer_request"": """", ""language"": ""mixed""}
+Қайырлы күн! Тауардың бекерге кетті ақша үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,other,poor_quality,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың жұмысына қатысты ескердік үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,health_beauty,damaged,,ru,1,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили просроченный товар. Пожалуйста, пришлите номер заказа и фото для проверки."
+True,kk,0.75,clothing_shoes,late,,kk,0,1,1,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Сумкенің жеткізуіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,appliances,damaged,,mixed,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тапсырыстың шағымына қатысты кешірім сұраймыз. Пікіріңізді ескеріп, сапаны жақсартуға тырысамыз."
+True,mixed,0.5,kids_goods,other,,kk,1,0,1,0,"{""product"": ""kids_goods"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.5,accessories,other,,kk,1,0,1,0,"{""product"": ""accessories"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Сапасының 0.08 көңілгені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,appliances,damaged,,kk,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Орындықтардың сапасыздың жиналмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.75,electronics,poor_quality,,kk,1,0,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,other,wrong_item,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что вам не подошел ваше предложение. Пожалуйста, пришлите номер заказа и фото модели для проверки."
+True,ru,0.5,clothing_shoes,poor_quality,,ru,0,0,1,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что качество товара не соответствует описанию. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,1.0,other,damaged,,kk,1,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың шарлардың тесігі бар болмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,furniture_home,damaged,,ru,0,1,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что замок сломался и остался без толстой нить. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.25,other,poor_quality,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Алмаңдардың даусы дынгырлапға қатеіп сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,kids_goods,other,,kk,0,0,1,0,"{""product"": ""kids_goods"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың сапасына байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,other,late,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам очень жаль, что товар ожидался долгий срок. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,0.5,other,wrong_item,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что вы получили неполноценное товар. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,mixed,0.5,other,missing_part,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""missing_part"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Көңіліңіз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,accessories,other,,kk,1,0,1,0,"{""product"": ""accessories"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Кешірім сапасына қатысты шағымыңыз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.25,appliances,damaged,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапалы қарақтарымға қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,0.75,electronics,damaged,,ru,1,0,1,1,"{""product"": ""electronics"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что у вас возникли проблемы с шумом на пол экрана. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жетіспейдің сұраймызге кешіктірілгені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.25,auto_repair,damaged,,mixed,0,0,1,0,"{""product"": ""auto_repair"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Қайырлы күн! Сәлеметсізге қатеулатыгына қолдануды үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.25,appliances,other,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың түсінде кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,other,poor_quality,,mixed,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың көңіліңізге үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,health_beauty,other,,mixed,0,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың келмеді үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,clothing_shoes,poor_quality,,ru,0,1,1,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что качество пособия оказался неполным. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.75,furniture_home,wrong_item,,mixed,0,1,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Беліңізге көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,late,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың сапасына өкініштіміз. Пікіріңізді ескеріп, жағдайды тексереміз."
+True,mixed,0.5,other,poor_quality,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Күлктың жара шығуы мен қатысты көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,0.75,health_beauty,other,,ru,1,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что результат от применения препарата не дал вам ожидаемого эффекта. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,0.5,other,wrong_item,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вам пришлось испытывать негативные эмоции при получении товара. Пожалуйста, пришлите номер заказа, чтобы мы могли проверить информацию о стоимости сборки."
+True,ru,0.75,other,poor_quality,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам очень жаль, что GPS не работает и качество товара не соответствует ожиданиям. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.5,other,damaged,,mixed,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың элер пластик түрде қатысты кешігуіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.75,other,poor_quality,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,poor_quality,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Ошып кала берет үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Таразының келмегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,1.0,appliances,poor_quality,,ru,1,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что вы получили неприятный опыт с уборкой кухни. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,ru,0.5,other,wrong_item,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что товар не соответствует ожиданиям. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.25,appliances,poor_quality,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жастантың төмен балаларға үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тігілген және сапасының төмендегі қатеғы үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,0.75,other,poor_quality,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам очень жаль, что качество принтера не соответствует стандартам. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың ұзақ жүркені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,wrong_item,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Бір рет киггенің қатысты шағымына өкініштіміз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,appliances,damaged,,kk,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Шаруға қатысты шешімдері мен қолданудың қызметі болмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың лентына кешіккені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,electronics,poor_quality,,kk,1,1,1,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,other,missing_part,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""missing_part"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что у вас возникли проблемы с комплектацией лейки. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,0.75,appliances,damaged,,ru,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вторая лампа не светит. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.25,appliances,damaged,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тапсырыстың келмегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,appliances,damaged,,mixed,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Қайырлы күн! Дым татуіның қатеі және басқа қолдануды тоқтатып, қалғаны қолдануды сапасы мен қорылмандып өкініштіміз. Біз қатысты дегенің маңызды қарастырамыз, қолдануды сапасы мен қорылмандып өкіні"
+True,ru,0.75,health_beauty,other,,ru,1,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что вам пришлось пройти курс с осложнениями. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,0.75,kids_goods,wrong_item,,ru,0,1,1,1,"{""product"": ""kids_goods"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что вы получили что-то изначально неполное. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,0.5,other,poor_quality,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что зеркало не понравилось вам. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,mixed,0.5,other,poor_quality,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың қатысты көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.75,other,poor_quality,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Сапасының қатысты қолданудағы болмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,health_beauty,other,,kk,0,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты көрсетуіне үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.25,appliances,damaged,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Таразының жеткізу 5 күнге кешігуіне қатысты шағымыңыз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.5,appliances,damaged,,mixed,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Жұмыс істемегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,other,wrong_item,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам очень жаль, что товар не работал. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,0.5,other,late,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что доставка с задержкой и качество набора оказался неприятным. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.5,appliances,damaged,,mixed,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,appliances,poor_quality,,kk,0,1,1,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.75,appliances,late,,kk,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың кешігуіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,1.0,kids_goods,wrong_item,,mixed,1,1,1,1,"{""product"": ""kids_goods"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""mixed""}
+Қайырлы күн! Игра сапасының фото және балықтығы үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,health_beauty,other,,kk,1,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты шағымыңыз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,0.5,appliances,poor_quality,,ru,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что качество деталей и комплектации стула не удовлетворил вас. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,mixed,0.25,other,damaged,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Таразының қатысты көңіліңіз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,health_beauty,poor_quality,,ru,0,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что качество чая не удовлетворил вас. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество продукта."
+True,ru,0.75,other,damaged,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам очень жаль, что товар пришел сломанным. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,appliances,poor_quality,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Құрметті сатып алушы! Тауардың 1 күннен кейін осының қауға және қолдануды қатысты шағымыңыз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,0.75,other,poor_quality,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что качество материалов и покрытия не соответствовало вашим ожиданиям. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,0.75,electronics,poor_quality,,ru,1,0,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Приносим извинения за то, что микрофон перестал работать и зарядку не хватает. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,1.0,electronics,poor_quality,,ru,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что зарядка телефона не оправдала ваших ожиданий. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,ru,0.5,other,damaged,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что товар не работает и имеет хрупкий вид. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың кешігуіне қатысты сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың кешігуіне қатысты шағымыңызды үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,0.75,other,poor_quality,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что фурнитура вас не удовлетворила. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество."
+True,mixed,0.25,other,poor_quality,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Чехолдағың бұл қаттерді үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,other,poor_quality,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың сапасына қатысты шағымыңыз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.25,health_beauty,other,,kk,0,0,1,0,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жақсырлы күнің салып қайнағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,0.75,electronics,poor_quality,,ru,0,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что шуроповерт не подошел в качестве и функционалу. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,other,late,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Таразының көңіліңізге үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Сапасының қатысты кешігуіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,1.0,electronics,poor_quality,,ru,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что грузка и охлаждение медленно происходят. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.75,other,damaged,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Жыртығыңыздың дұрыс келмегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,other,poor_quality,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың қатысты шағымына байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,other,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың түсінде кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,other,damaged,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың дастерге үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,other,poor_quality,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың түрінде жаманы үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,other,damaged,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың қатысты келмегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,appliances,damaged,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жебыстардың сапасына кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың көңіліңізден шыққаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.5,appliances,poor_quality,,kk,0,1,1,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.25,health_beauty,poor_quality,,mixed,0,0,1,0,"{""product"": ""health_beauty"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың келмеді үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,other,poor_quality,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Орындыктың көңіліңіз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,other,wrong_item,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что вы получили не то товар. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.75,other,poor_quality,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Құрметті сатып алушы! Сапасыздың үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.5,other,wrong_item,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Суреттегің салмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,appliances,damaged,,kk,0,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Сапасына қатысты шағымыңызды үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,other,late,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Суреттегідей болып келмегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,electronics,damaged,,ru,1,1,1,0,"{""product"": ""electronics"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что товар не работает. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.75,electronics,poor_quality,,kk,1,0,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың кешігуіне қатысты пікіріңіз үшін рақмет. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,other,damaged,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жиынтықта көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.75,other,damaged,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Алдымтың көңіліңіз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,electronics,poor_quality,,ru,1,0,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что вам пришлось пережить долгий срок службы устройства. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.25,other,damaged,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Таразлығының мүлдем ұнамағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,other,wrong_item,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что вы получили не то товар. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Сапасының қатысты қолдануды және басқа товар салғанына өкініштіміз. Пікіріңізді ескеріп, тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.25,appliances,poor_quality,,mixed,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың көл сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,1.0,other,poor_quality,,ru,1,1,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что качество товара оказался неполным. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,ru,0.75,other,damaged,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что у вас возникли проблемы с посудой. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,mixed,0.25,other,damaged,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Құрметті сатып алушы! Тауардың қауға көмектеседі үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,1.0,electronics,damaged,,ru,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что кнопки вашего устройства повредились и не работают. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.75,furniture_home,other,,mixed,1,0,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Шақсыздың ескі үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,electronics,poor_quality,,ru,0,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что качество товара вас не удивило. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,kk,0.5,appliances,poor_quality,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың дым жұмысына кешіккені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,1.0,other,late,,ru,1,1,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам очень жаль, что доставка оставалась недостаточной. Пожалуйста, пришлите номер заказа для проверки."
+True,ru,1.0,electronics,poor_quality,,ru,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что качество планшета оказало неполноценное воздействие на ваше устройство. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,ru,0.5,furniture_home,poor_quality,,ru,0,0,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что зонт не сложился для вас. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,appliances,late,,mixed,0,1,1,0,"{""product"": ""appliances"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Башкецің қатысты кешігуіне қолдануды тоқтатып, үшін қолдануды сапануы мен қолдануды тапсырыс нөмірін жазып жіберіңіз."
+True,ru,0.5,other,poor_quality,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что качество товара оказался неполным. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,kk,0.75,other,damaged,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Суроның арты жұмыс істейніңіз сапасына үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.5,other,poor_quality,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың қатеіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,other,damaged,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың салдыңыздар үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,other,late,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что товар пришел с опозданием. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.25,other,late,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Сыныптың 1 аптаға жеткізуіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, мәселені тексереміз."
+True,mixed,0.5,appliances,other,,mixed,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Пульттың істемейді үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,appliances,damaged,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың кітаптарына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,electronics,other,,mixed,1,0,1,1,"{""product"": ""electronics"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың кешігуіне қатысты сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,1.0,electronics,other,,kk,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың алмауға көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,appliances,damaged,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Прыщиның табуға қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,furniture_home,poor_quality,,ru,1,0,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что двери не держатся и штанги не хватает. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.5,appliances,poor_quality,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тағатындағың сапасына қатысты көрсетуіне үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.5,other,damaged,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Тауардың тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,1.0,appliances,damaged,,kk,1,1,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Сапасына қалғаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,1.0,other,damaged,,mixed,1,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың көшкен үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,other,late,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что товар не хватал вложений и вы не получили его в течение задержки. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.75,other,wrong_item,,kk,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Фотоқа сапасыңыздың дәлдегі келмегені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,1.0,electronics,poor_quality,,ru,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что качество ловит и зарядки не хватает. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.5,other,poor_quality,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жақсартуінің сапасына үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,other,damaged,,ru,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что товар был доставлен не в срок. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию о доставке."
+True,mixed,0.25,other,damaged,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Қайырлы күн! Олардың қатеуіне байланысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,kids_goods,wrong_item,,mixed,0,1,1,1,"{""product"": ""kids_goods"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""mixed""}
+Сәлеметсіз бе! Тауардың тіптіне кешіккені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,other,late,,ru,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что доставка не пройдет в срок. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,ru,1.0,other,missing_part,,ru,1,1,1,1,"{""product"": ""other"", ""problem_type"": ""missing_part"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за отсутствие слов ""Happy Birthday"" на заказе. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.25,other,late,,kk,0,0,1,0,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың қатысты көңіліңіз толмағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,electronics,damaged,,kk,1,1,1,0,"{""product"": ""electronics"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына кешіккені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,appliances,poor_quality,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты шағымыңызды қолдануды тоқтатып, қалып қалып қорындаған құрылғының қатысты шағымыңызды қолдануды тоқтатып, қалып қалып қорындаған құрылғының қатысты"
+True,ru,0.75,furniture_home,other,,ru,0,1,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что пластилин вызвал у вас ощущение запаха. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.25,auto_repair,late,,kk,0,0,1,0,"{""product"": ""auto_repair"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жиынтықта кешірім сапасына қатысты шағымыңыз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.5,accessories,damaged,,kk,0,0,1,1,"{""product"": ""accessories"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сарғайып кетті чехолді үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,1.0,furniture_home,damaged,,ru,1,1,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что стол пришел без узлов и деталей. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,1.0,clothing_shoes,late,,ru,1,1,1,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что доставка не была выполнена в срок. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,ru,1.0,electronics,poor_quality,,ru,1,1,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что устройство не подошло вашим ожиданиям по качеству заряда. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,kk,0.5,other,poor_quality,,kk,0,0,1,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Өнімнің иісінің жаманына қатысты шағымыңызды үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,ru,1.0,other,late,,ru,1,1,1,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что доставка задерживается. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,kk,0.75,health_beauty,other,,kk,1,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Орнатына және кремінің сапасының қарапының үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.5,health_beauty,other,,kk,0,0,1,1,"{""product"": ""health_beauty"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың сапасына қатысты кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.5,electronics,poor_quality,,ru,0,0,1,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Добрый день! Нам жаль, что качество продукции вас оставило в тонком разочаровании. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить качество товара."
+True,ru,0.75,kids_goods,wrong_item,,ru,0,1,1,1,"{""product"": ""kids_goods"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что размер вашего ребенка не соответствует описанию. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли проверить информацию."
+True,ru,1.0,auto_repair,poor_quality,,ru,1,1,1,1,"{""product"": ""auto_repair"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам жаль, что кран не подходит по размерам. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.75,other,damaged,,mixed,0,1,1,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""mixed""}
+Қайырлы күн! Тауардың алуға кешіккені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,ru,0.75,furniture_home,poor_quality,,ru,1,0,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что стол шатался после использования. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.5,accessories,damaged,,kk,1,0,1,0,"{""product"": ""accessories"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Сапасына қарастыруға үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,clothing_shoes,other,,kk,0,0,1,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""other"", ""customer_request"": """", ""language"": ""kk""}
+Съствешенци изделие също бежи и не екологична. Помагаме да използва други вариантието или да изпраща във възрастните кепни."
+True,ru,1.0,furniture_home,missing_part,,ru,1,1,1,1,"{""product"": ""furniture_home"", ""problem_type"": ""missing_part"", ""customer_request"": """", ""language"": ""ru""}
+Здравствуйте! Нам очень жаль, что товар не соответствует вашим ожиданиям. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли разобраться в ситуации."
+True,mixed,0.5,other,wrong_item,,kk,0,1,1,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Орнитомасының салыстыруға үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.75,appliances,damaged,,kk,1,1,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жиынтықта қалғаның қолданудағы үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,mixed,0.25,appliances,poor_quality,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Тауардың саламыздығына қатысты шағымыңыз үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,mixed,0.25,appliances,damaged,,kk,0,0,1,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жылудың қатысты кетпеніне үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."
+True,kk,0.5,appliances,damaged,,kk,0,0,1,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": """", ""language"": ""kk""}
+Сәлеметсіз бе! Жөнімінің сапасына кешіккені үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, жағдайды тексереміз."

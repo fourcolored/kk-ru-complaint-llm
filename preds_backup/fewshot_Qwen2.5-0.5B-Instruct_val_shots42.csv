@@ -1,0 +1,251 @@
+valid_json,language,acc,pred_product,pred_problem_type,pred_customer_request,pred_language,ok_product,ok_problem_type,ok_customer_request,ok_language,output
+True,kk,0.75,electronics,poor_quality,,mixed,1,1,1,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""mixed""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с доставкой. Пожалуйста, предоставьте номер заказа и фотографии товара, чтобы мы могли рассмотреть возможность доставки."
+True,ru,0.5,other,wrong_item,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для проверки доставленных товаров."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,electronics,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,smartphones,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""smartphones"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,damage,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""damage"", ""language"": ""ru""}
+Конечно, я помогу вам с этим. Пожалуйста, предоставьте номер заказа и фотографии, чтобы мы могли рассмотреть возможность замены."
+True,mixed,0.25,electronics,wrong_item,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,poor_quality,exchange,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Конечно, я могу поменять на более качественный вариант."
+True,mixed,0.25,clothing_shoes,damaged,exchange,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Конечно, я помогу вам с этим. Пожалуйста, предоставьте номер заказа и фотографии товара, чтобы мы могли помочь вам с обменом."
+True,kk,0.25,other,wrong_item,refund,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.25,clothing_shoes,poor_quality,wrong_item,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""wrong_item"", ""language"": ""ru""}"
+True,ru,0.25,electronics,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Магазин жоюн кеңири жылдары жөндіріп кеңири жылдары жөндіріп кеңири жылдары жөндіріп кеңири жылдары жөндіріп кеңири жылдары жөндіріп кеңири жылдары жөндіріп кеңири жылдары жөндіріп кеңири"
+True,ru,0.5,other,poor_quality,refund,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.25,animals,different_pets,exchange,ru,0,0,0,1,"{""product"": ""animals"", ""problem_type"": ""different_pets"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.5,other,wrong_item,delivery,ru,1,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понял ваше сообщение. Мы рады, что вы убедились, что все правильно. Если у вас возникнут еще вопросы или проблемы, пожалуйста, обратитесь к нам."
+True,ru,0.5,other,poor_quality,return,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,ru,0.5,other,poor_quality,refund,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.75,clothing_shoes,poor_quality,damage,ru,1,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""damage"", ""language"": ""ru""}"
+True,ru,0.25,clothing_shoes,damage,exchange,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""damage"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото товара для оформления возврата."
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,damaged,damage,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": ""damage"", ""language"": ""ru""}"
+True,mixed,0.25,other,wrong_item,refund,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,missing_part,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,clothing_shoes,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жақсы шығар деп, жақсы көптеген кезде жақсы шығар деп."
+True,ru,0.25,other,damage,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""damage"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,clothing_shoes,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,electronics,wrong_item,refund,mixed,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""mixed""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Купил туфельки, но они не подошли мне. Консистенция была жестока, но кожа не чувствовала себя хорошо."
+True,ru,0.5,appliances,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,appliances,missing_part,missing_part,ru,0,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""missing_part"", ""customer_request"": ""missing_part"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,missing_part,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с доставкой. Пожалуйста, предоставьте номер заказа и фотографии для проверки."
+True,mixed,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.25,electronics,poor_quality,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с доставкой. Пожалуйста, предоставьте номер заказа и фотографии товара, чтобы мы могли уточнить детали."
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Качество мебели жана детали не соответствуют. Пожалуйста, пришлите номер заказа и фото для обновления."
+True,ru,0.75,electronics,poor_quality,replacement,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""replacement"", ""language"": ""ru""}
+Конечно, я помогу вам с этим. Вот как можно сделать это:
+1. Перед тем как отправить ваш заказ, проверьте наличие аккумулятора на сайте или в магазине. Если он не работает, вы можете его заменить.
+2. Если аккумулятор не работает, попробуйте использовать другой аккумулятор. Если проблема решена, вы сможете вернуть ваш заказ.
+3. Если аккумулятор работает, но выходит за пределы сети, вы можете восстановить его через сервисный центр."
+True,mixed,0.0,electronics,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,damaged,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.75,other,poor_quality,damage,ru,1,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""damage"", ""language"": ""ru""}
+Кота не хватает жесткости у ребер, что привело к его повреждению."
+True,ru,0.25,clothing_shoes,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,electronics,poor_quality,refund,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.5,other,wrong_item,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для оформления возврата."
+True,mixed,0.25,other,poor_quality,damage,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""damage"", ""language"": ""ru""}"
+True,kk,0.0,music,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""music"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы исправим ошибку. Мы отправили товар качественным. Пожалуйста, пришлите номер заказа и фото товара, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,electronics,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,damage,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""damage"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понимаю ваше беспокойство. Мы рады, что вы испытываете проблемы с продуктом. В качестве сервисного менеджера, я могу предложить следующее:
+1. Узнайте, как можно улучшить качество вашего продукта.
+2. Сделайте заявку на замену или обмен.
+3. Если у вас есть дополнительные вопросы, обращайтесь к нам через форму обратной связи.
+Пожалуйста, уточните все детали, чтобы мы могли лучше поддерживать вас."
+True,ru,0.5,appliances,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,refund,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,poor_quality,return,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,ru,0.75,appliances,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для оформления возврата."
+True,ru,0.5,electronics,damaged,damage,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""damaged"", ""customer_request"": ""damage"", ""language"": ""ru""}"
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,late,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для оформления возврата."
+True,mixed,0.0,other,damaged,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,damaged,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с этим. Мебель пришла поцарапанной, со сколами, железки ходунки помятые. Все мебель исчеркана фломастером, отмыть нереально."
+True,kk,0.0,electronics,wrong_item,delivery,mixed,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""mixed""}"
+True,kk,0.25,electronics,wrong_item,delivery,mixed,0,1,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""mixed""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажи, жою, жылдары жөнүндө жана көбүнчө көрсөтүү жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө жөнүндө"
+True,kk,0.25,books,wrong_item,,mixed,0,0,1,0,"{""product"": ""books"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""mixed""}"
+True,kk,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,electronics,wrong_item,refund,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.5,electronics,poor_quality,,mixed,0,1,1,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""mixed""}
+Жалоба на плохий качественный продукт! Пишуте перестают использовать."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,wrong_item,refund,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,poor_quality,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""poor_quality"", ""language"": ""ru""}
+Качество товара очень низкое. Цена слишком высока. Жалоба на качество и цену."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы испытываем极大的歉意。Товар не работает, поэтому мы не можем предоставить вашему ребенку услугу. Мы также не можем предложить вам деньги на ветер. Вместо этого мы рекомендуем обратиться к другому магазину или обратиться к специалисту для решения проблемы."
+True,mixed,0.5,electronics,wrong_item,refund,mixed,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""mixed""}"
+True,ru,0.75,appliances,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с этим. Пожалуйста, предоставьте номер заказа и фотографии для проверки качества."
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с доставкой. Пожалуйста, предоставьте номер заказа и фотографии товара, чтобы мы могли уточнить детали."
+True,mixed,0.25,other,wrong_item,refund,ru,1,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.25,electronics,poor_quality,refund,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,food,missing_part,drink,ru,0,0,0,1,"{""product"": ""food"", ""problem_type"": ""missing_part"", ""customer_request"": ""drink"", ""language"": ""ru""}"
+True,ru,0.5,other,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,refund,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""refund"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для оформления возврата."
+True,mixed,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для оформления возврата."
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жаңың кеңесінде жою, қалады және қалады кісінің маанип беріледі. Жаңың кеңесінде жою, қалады және қалады кісінің маанип беріледі."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажи, пожалуйста, пришлите номер заказа и фото товара для проверки качества."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,poor_quality,damage,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""damage"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,refund,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для проверки доставленности."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажиңіздің өзінің мааниында, 56 алуға не советую. Ақпараттардың өзінің мааниында 53 а 55 тер интернет жоқ болып қала береді."
+True,mixed,0.25,food,poor_quality,,ru,0,0,1,0,"{""product"": ""food"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,refund,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.25,other,wrong_item,refund,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы исправим это. Мы отправим ваш заказ в течение следующих дней."
+True,kk,0.25,electronics,poor_quality,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.25,other,late,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,poor_quality,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""poor_quality"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,electronics,damaged,exchange,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,clothing_shoes,poor_quality,wrong_item,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""wrong_item"", ""language"": ""ru""}"
+True,mixed,0.25,food,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""food"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,electronics,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.5,other,wrong_item,delivery,ru,1,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,electronics,wrong_item,refund,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.75,other,missing_part,delivery,ru,1,1,0,1,"{""product"": ""other"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мошенники? Бірінші көбүнчө маңыздың көбүнчө көрсөтін жана көбүнчө көрсөтін жөндірум."
+True,kk,0.25,other,wrong_item,refund,ru,1,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,electronics,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,electronics,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.25,electronics,wrong_item,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,damaged,damage,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": ""damage"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мен маңыздың көбүнчө көрсөтін жана көптеген көрсөтін көп маңыздың көбүнчө көрсөтін жана көптеген көрсөтін көп маңыздың көбүнчө көрсөтін жана көптеген көрсөтін көп маңыздың көбүнчө к"
+True,ru,0.25,other,wrong_item,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,electronics,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,clothing_shoes,poor_quality,exchange,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Мне очень жаль, что вы столкнулись с такой проблемой. Пожалуйста, пришлите номер заказа и фото для обмена."
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажиңіздің көбүнчө көрсөтін белгилүү жана көрсөтін маанилүү жөнүндө жөнүндө жөнүндө жүргүзгөн."
+True,mixed,0.0,clothing_shoes,wrong_size,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_size"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,appliances,damaged,damage,ru,1,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": ""damage"", ""language"": ""ru""}
+Конечно, я помогу вам с этим. Возможно, это связано с тем, что вы используете шумящий или шумный комплект. Возможно, это связано с тем, что вы используете шумящий или шумный комплект. Возможно, это связано с тем, что вы используете шумящий или шумный комплект."
+True,ru,0.5,other,poor_quality,poor_quality,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""poor_quality"", ""language"": ""ru""}"
+True,ru,0.5,electronics,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,electronics,wrong_item,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.75,other,missing_part,delivery,ru,1,1,0,1,"{""product"": ""other"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,wrong_item,return,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,electronics,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Купил эту сумку, но она не соответствует ожиданиям. Цена была слишком высока. Возможно, это связано с качеством."
+True,ru,0.25,electronics,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с доставкой. Пожалуйста, предоставьте номер заказа и фотографии товара, чтобы мы могли уточнить детали."
+True,ru,0.5,electronics,poor_quality,refund,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.5,other,damaged,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,appliances,late,delivery,ru,0,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,electronics,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,food,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""food"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,electronics,late,delivery,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,mixed,0.0,music_instruments,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""music_instruments"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,damaged,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень рады, что вы нашли нас! Мы стараемся доставить товары быстро и качественно. Если у вас возникнут вопросы или проблемы, пожалуйста, сообщите нам."
+True,mixed,0.5,electronics,wrong_item,refund,ru,1,1,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.5,other,wrong_item,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,clothing_shoes,missing_part,delivery,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.5,electronics,poor_quality,delivery,ru,1,1,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,delivery,late,delivery,ru,0,1,0,0,"{""product"": ""delivery"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.75,electronics,poor_quality,damage,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""damage"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для обновления информации о том, как произошло это поведение."
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,wrong_item,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,wrong_item,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,refund,ru,1,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,damaged,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Бірден сәбиге аллергия бердің маанилі жана брендке ауысуға тура келеді. Мүмкін сапалы шығар, бірақ біздің сәбиге келмеді."
+True,mixed,0.0,other,poor_quality,damage,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""damage"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}"
+True,ru,0.5,electronics,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,refund,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}
+Пожалуйста, пришлите номер заказа и фото для оформления возврата."
+True,mixed,0.0,other,poor_quality,poor_quality,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""poor_quality"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.5,electronics,poor_quality,delivery,ru,1,1,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.75,books,wrong_item,,ru,0,1,1,1,"{""product"": ""books"", ""problem_type"": ""wrong_item"", ""customer_request"": """", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,poor_quality,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""poor_quality"", ""language"": ""ru""}"

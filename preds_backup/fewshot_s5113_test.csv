@@ -1,0 +1,319 @@
+valid_json,language,acc,pred_product,pred_problem_type,pred_customer_request,pred_language,ok_product,ok_problem_type,ok_customer_request,ok_language,output
+True,kk,0.5,clothing_shoes,wrong_item,delivery,ru,1,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалпы, позор! Приносим извинения за то, что вы нашарында айтылаты. Мы можем доставить вашу сапашту, но у вас есть еще одна задача - доставка. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы рады кеңіз! Приносим извинения за плохую доставку. Мы будем жылдары жазып кеңінде басқа 2 күнге кешігіп келди. Мен қорықтары жазып кеңінде басқа 1 күнге кешігіп келди. Бұл қорықтары жазып кеңінде басқа 3 күнге к"
+True,ru,0.5,clothing_shoes,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,shampoo,poor_quality,return,ru,0,1,0,0,"{""product"": ""shampoo"", ""problem_type"": ""poor_quality"", ""customer_request"": ""return"", ""language"": ""ru""}
+Кажиңіздің шампунша кезде жазылат, ойындардың жетінінде жылдыруу жана көбүнчө жетінде жылдыруу және келген көбүнчө жетінде жылдыруу және келген көбүнчө жетінде жылдыруу және келген көбүнчө жетінде жылды"
+True,mixed,0.0,other,wrong_item,return,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли то, что хотели. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с возвратом."
+True,kk,0.25,clothing_shoes,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жылдың көбүнчө, жазылған жою. Мен маған ұнаған жоқ, маңыздың маңыздың көбүнчө жазылған жою. Көбүнчө көп көрсөтінде жазылған жою."
+True,mixed,0.0,clothing_shoes,poor_quality,return,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""return"", ""language"": ""ru""}
+Мы пожалуйста, пришлите номер заказа и фото для получения полного перечня проблем."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли нужные товары. Мы рады, что вы нашли их. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам доставить товар."
+True,kk,0.25,stationery_books,late,delivery,ru,0,1,0,0,"{""product"": ""stationery_books"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы жазып, телефон машинасының маанилери 6 күн кешігіп келді. Мы жазып, қажет қорында машинасының маанилери 6 күн кешігіп келді."
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту татаури. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.0,clothing_shoes,poor_quality,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Берілген купюра жазыңызге жөндірум. Бул купюра жазыңызге жөндірум, бирок көбүнчө көйгөй жана көптеген көбүнчө көйгөй жөндірум."
+True,mixed,0.25,electronics,late,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту табуировку. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,kk,0.5,appliances,poor_quality,delivery,ru,1,1,0,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не согласились с предложенным способом доставки. Пожалуйста, пришлите номер заказа и фото для получения дополнительной информации."
+True,ru,0.25,clothing_shoes,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я помогу вам с доставкой."
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,electronics,wrong_item,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жылдың маңыздың көбүнчө көп көрсөтінде жазылған жоюн көптеген көрсөтін көйгөн жана көп көрсөтін көйгөн жасаганын көрсөтін көйгөн жана көп көрсөтін көйгөн жашылымдардың көбүнчө"
+True,ru,0.5,clothing_shoes,wrong_item,refund,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту одежду. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с возвратом."
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,appliances,missing_part,delivery,ru,0,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень испортили вашу продукцию. Мы отправим все необходимые детали на ваш адрес."
+True,mixed,0.25,other,poor_quality,delivery,ru,1,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалоба на доставку! Приносим извинения за то, что вы получили не такую продукцию. Мы стараемся сделать все возможное для лучшей доставки, но иногда это может быть трудно. Если у вас возникнут еще вопросы или проблемы, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,mixed,0.0,clothing_shoes,damaged,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,delivery,ru,1,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли нужные товары. Мы можем доставить их в любое удобное для вас время."
+True,mixed,0.0,sports_leisure,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""sports_leisure"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы рады кеңіз, бекерге кетті ақша жазыңыз. Бирок, кеңінде маңызды жөндіру мүмкүн."
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалпы, жазыңыз. Күндегі қалыматтары жазыңыз."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,missing_part,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,appliances,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,appliances,poor_quality,return,ru,0,1,0,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,mixed,0.0,clothing_shoes,late,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,electronics,poor_quality,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы позабудем, что вы уже прибыли. Мы рады, что вы довольны. Если у вас возникнут еще вопросы или нужна помощь, не стесняйтесь обращаться."
+True,ru,0.25,other,wrong_item,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту модель. Мы рекомендуем использовать актуальные модели для лучшей цены и качества."
+True,ru,0.25,clothing_shoes,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понял. Мы исправили ошибку. Ваша покупка будет доставлена в течение следующих дней."
+True,kk,0.25,other,wrong_item,delivery,ru,1,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту тесігі башка. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам доставить тесіг."
+True,ru,0.5,clothing_shoes,damaged,exchange,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили замок, который не был правильно стежен. Мы рады, что вы нашли его в наличии. Если вы хотите получить новый замок, пожалуйста, обратитесь к нам через наш сайт или позвоните нам на мобильное приложение."
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалоба на доставку! Приносим извинения за то, что вы получили не такую качественную продукцию. Мы стараемся сделать все возможное для лучшей доставки, но иногда это может быть трудно. Если у вас возникнут еще вопросы или проблемы, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,mixed,0.0,clothing_shoes,large_size,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""large_size"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,delayed_delivery,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""delayed_delivery"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Мы очень жаль, что вы испытываете отвратительное отношение к продавцу. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы рады кеңири көбүнчө, анын қорында көптеген көп көрсөтінде көбүнчө болот. Мен көп көрсөтінде көбүнчө болушы мүмкүн."
+True,kk,0.25,appliances,wrong_item,delivery,mixed,0,1,0,0,"{""product"": ""appliances"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""mixed""}"
+True,mixed,0.0,clothing_shoes,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жылдың көбүнчө маңыздың қазақ түрінде, қажет айтылат. Көбүнчө маңыздың қазақ түрінде, қажет айтылат."
+True,mixed,0.25,clothing_shoes,wrong_item,return,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,ru,0.5,electronics,late,delivery,ru,1,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,electronics,poor_quality,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Берілген товартар қазақ түрінде жылдарда қорып табиғатта қолданыштуу және қазақ түрінде жылдарда қорып табиғатта қолданыштуу және қазақ түрінде қорып табиғатта қолданыштуу және қазақ түрінде қорып таби"
+True,mixed,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Берілген крючоктың жылдарыңызге жазылған крючкиның жылдарыңызге жазылған крючки және крючкиның жылдарыңызге жазылған крючкиның жылдарыңызге жазылған крючки және крючкиның жылдарыңызге жазылған крючкиның жылдарыңы"
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалпы жазыңыз, айтылат. Качество жақсы, айтылат. Жаңыңыз, айтылат."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту татуирову. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,ru,0.5,appliances,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,clothing_shoes,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не то. Мы рекомендуем обратиться к продавцу для получения дополнительной информации о товарах."
+True,kk,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,return,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,mixed,0.5,appliances,poor_quality,delivery,mixed,0,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""mixed""}"
+True,ru,0.75,apptech,poor_quality,,ru,0,1,1,1,"{""product"": ""apptech"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Конечно, я понял. Приносим извинения за недоразумение. Мы будем стараться улучшить качество наших продуктов. Если у вас возникнут еще вопросы, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,ru,0.25,appliances,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понял. Важно, чтобы вы всегда были довольны качеством и сервисом. Если у вас есть вопросы или нужна помощь, не стесняйтесь обращаться."
+True,ru,0.5,other,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что ваш GPS не работает или качество не соответствует ожиданиям. Мы стараемся улучшить качество наших товаров, но это может потребовать дополнительных усилий. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.0,appliances,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажиңіз, қайырлы күн! Прибордың істемей қалғаны және пар шықпағаны үшін кешірім сұраймыз. Тапсырыс нөмірі мен суретін жіберсеңіз, тексереміз."
+True,kk,0.0,other,wrong_item,refund,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы нашары сапасы жақсы. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с возвратом."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вам прислали не те татуировки. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.0,clothing_shoes,damaged,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Берілген жаңын арқылы келген қолду мүмкіндігінде кеңири жазылат. Бул қолда көбүнчө көп көрсөтінде жасаган."
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли подходящий сапашкы. Мы отправили его на доставку, но вы не получили. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,ru,0.5,accessories,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""accessories"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли ту же татау. Мы отправили ее на доставку, но она не поставлена. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не тот товар. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,damaged,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,mixed,0.5,electronics,poor_quality,delivery,ru,1,1,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень испортили ваше устройство. Мы рекомендуем обратиться за помощью к специалисту для устранения проблемы."
+True,ru,0.25,electronics,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не соответствующую лифке или не полностью заполненную комплектацию. Мы обязательно уточним вашу заявку и отправим вам новый товар."
+True,ru,0.25,appliances,missing_part,delivery,ru,0,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.5,electronics,wrong_item,delivery,ru,1,1,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,clothing_shoes,damaged,exchange,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,ru,0.75,health_beauty,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""health_beauty"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.75,other,wrong_item,delivery,ru,1,1,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,wrong_item,return,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалоба на доставку! Приносим извинения за то, что товар не соответствует ожиданиям. Мы стараемся сделать все возможное для лучшей доставки, но иногда это может быть сложно. Если у вас есть дополнительные вопросы или нужна помощь, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,kk,0.25,clothing_shoes,missing_part,,ru,0,0,1,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": """", ""language"": ""ru""}
+Жука. Сапасы онша емес. Мен сапасында маңызды айтылат. Бул сапасында маңызды айтылат."
+True,kk,0.0,clothing_shoes,damaged,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,mixed,0.0,clothing_shoes,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы позорим, что вы получили не такую качественную электронику. Мы рекомендуем обратиться на официальный сайт или по телефону для получения информации об этом."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не функциональную продукцию. Мы стараемся улучшить качество наших товаров, но иногда это может происходить. Если у вас возникнут еще вопросы или проблемы, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,ru,0.5,electronics,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень испортили вашу покупку. Приложение отсутствует, качество - это самое главное. Мы не можем предложить вам возврат или замену. Вместо этого, мы рекомендуем обратиться к специалисту для решения проблемы."
+True,mixed,0.25,clothing_shoes,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень испортили ваше устройство. Мы рекомендуем обратиться за помощью к специалисту для ремонта."
+True,kk,0.0,appliances,missing_part,delivery,ru,0,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Берілген телефон жақсы, бірақ екі аптадан кейін әкелді, доставка уақытылы келмеді. Бұл телефон адамдардың көбүнчө маанилі болгон."
+True,mixed,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы обманывали нас. Мы не можем обмануть вас. Если у вас возникнут вопросы или проблемы, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,kk,0.25,personal_care,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""personal_care"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,appliances,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень жаль, что вы испытываете проблемы с качеством вашего товара. Мы рекомендуем обратиться за помощью к продавцу или специалисту по ремонту."
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жылдың жана жылдың көбүнчө көп көрсөтін айнымалдары жазылат. Мен көптеген көбүнчө көрсөтін айнымалдары жазылат."
+True,ru,0.25,clothing_shoes,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень испортили ваше чайноеческое платье. Мы рекомендуем обратиться за помощью к специалисту для ремонта."
+True,ru,0.25,appliances,damaged,exchange,mixed,0,1,0,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""mixed""}"
+True,kk,0.0,camera,missing_part,delivery,ru,0,0,0,0,"{""product"": ""camera"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,appliances,poor_quality,delivery,mixed,0,1,0,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""mixed""}"
+True,ru,0.5,electronics,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы исправили проблему! Мы отправили ваше устройство в срок. Если у вас возникнут еще вопросы, пожалуйста, обратитесь к нам."
+True,ru,0.75,electronics,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы исправим это. Мы отправим ваш телефон в магазин для доставки."
+True,ru,0.75,electronics,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я могу помочь вам с доставкой."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалпы, жылдарда маңызды жана көбүнчө көрсөтін келген басқа көптеген көрсөтін кеңес бермеймін. Жерлерге кеңес бермеймін, көбүнчө көрсөтін кеңес бермеймін және көбүнчө көрсөтін кеңес бермеймін жы"
+True,ru,0.75,furniture_home,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""furniture_home"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я могу помочь вам с доставкой."
+True,mixed,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,electronics,poor_quality,replace_batteries,ru,0,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""replace_batteries"", ""language"": ""ru""}
+Конечно, я могу помочь вам с заменой батареи. Пожалуйста, предоставьте номер вашего заказа и фотографии для обнаружения проблемы."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,damaged,exchange,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""exchange"", ""language"": ""ru""}
+Берілген купонтер маанилі жана көптеген көп күнің ішінде кезінде күйіп кеттілді."
+True,ru,0.75,electronics,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,clothing_shoes,poor_quality,exchange,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""exchange"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,missing_part,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,delivery,late,delivery,ru,0,1,0,0,"{""product"": ""delivery"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Берілген көбүнчө көп айтылат. Бул көп айтылымда жазылған көптеген көбүнчө көп айтылымда жазылған көп айтылымда жазылған көптеген көбүнчө көп айтылымда жазылған көптеген көбүнчө көп айтылымда жазылған к"
+True,mixed,0.25,electronics,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень жаль, но у нас нет доступа к вашему заказу. Мы можем помочь вам с доставкой?"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли нужные товары. Мы рады, что вы нашли их. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам доставить товар."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту татақтуу. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалпы, позабельте, як айтылат. Сапасы өте нашар, шруптары дұрыс келмейді, тесиктері кіші, одноразовый. Жалпы, позабельте, як айтылат."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту татуировку. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.0,electronics,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,other,wrong_item,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили совсем другой товар. Мы стараемся всегда предоставить вам товары, соответствующие вашим потребностям. Если у вас возникнут еще вопросы, пожалуйста, обратитесь к нам."
+True,kk,0.0,other,wrong_item,return,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,mixed,0.25,clothing_shoes,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли подходящий костюм для вас. Мы рекомендуем обратиться к специалисту для получения нужного товара."
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,clothing_shoes,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы понимаем, что вы испытываете трудности с покупкой. Мы рады, что вы нашли нас. Для доставки товара мы используем доставку по России. Если у вас возникнут дополнительные вопросы или проблемы, пожалуйста, обратитесь к нам через форму обратной связи."
+True,mixed,0.5,electronics,poor_quality,,ru,1,0,1,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Кажи, пожалуйста, пришлите номер заказа и фото для получения возврата."
+True,kk,0.25,electronics,poor_quality,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,return,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,kk,0.0,clothing_shoes,missing_part,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,electronics,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажется, вы испытываете проблемы с доставкой. Возможно, вам нужно обратиться к специалисту для уточнения информации о времени доставки."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы понимаем, что вы не довольны нашими услугами. Мы рады, что вы нашли нас. Если у вас возникнут еще вопросы или проблемы, пожалуйста, обратитесь к нам через форму обратной связи."
+True,ru,0.25,other,delayed_delivery,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""delayed_delivery"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не то. Мы стараемся быть максимально точными, но иногда могут возникнуть проблемы. Если у вас возникнут еще вопросы, пожалуйста, обратитесь к нам через форму обратной связи."
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,appliances,damaged,replacement,mixed,0,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": ""replacement"", ""language"": ""mixed""}"
+True,ru,0.5,clothing_shoes,poor_quality,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понял. Мы исправили ошибку и отправим ваш заказ в ближайший день."
+True,ru,0.5,clothing_shoes,damaged,delivery,ru,0,1,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,other,wrong_item,return,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли подходящий вариант. Если у вас есть еще вопросы или нужна помощь, пожалуйста, обратитесь к нам через форму обратной связи."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я могу помочь вам с доставкой. Пожалуйста, предоставьте номер вашего заказа и фотографии для проверки качества."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не то. Мы рады, что вы нашли нужный товар. Если у вас возникнут еще вопросы или вам нужна помощь, пожалуйста, обратитесь к нам."
+True,ru,0.75,appliances,poor_quality,return,ru,1,1,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Жалпы жылдың маңызды айтылуы жана көбүнчө көрсөтін көрсөтін жашырып, көптеген қажеттерге бир адамдардың маңызды айтылуу жазылат."
+True,ru,0.25,stationery_books,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""stationery_books"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажи, пожалуйста, пришлите номер заказа и фото для получения обратной связи."
+True,ru,0.75,electronics,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,clothing_shoes,missing_part,delivery,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли подходящий подобный товар для вашего ребенка. Мы рады, что смогли помочь вам найти подходящий вариант."
+True,kk,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы позабудем, что вы уже получили товар. Мы рады, что вы довольны нашими услугами. Если у вас возникнут еще вопросы или нужна помощь, не стесняйтесь обращаться."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли подходящий вариант. Мы стараемся сделать все возможное для вашего удобства. Если у вас возникнут еще вопросы, пожалуйста, обратитесь к нам через форму обратной связи."
+True,kk,0.25,food,poor_quality,,ru,0,0,1,0,"{""product"": ""food"", ""problem_type"": ""poor_quality"", ""customer_request"": """", ""language"": ""ru""}
+Берілген жеке көбүнчө күнді жана көптеген жакында жасаганы болот. Бул жеке көбүнчө күнді жана көптеген жакында жасаганы болот."
+True,kk,0.0,other,wrong_item,return,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,mixed,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту табуировку. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,ru,0.5,other,late,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""late"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы пришли с опозданием. Мы стараемся быть максимально точными, но иногда это может происходить. Если у вас возникнут еще вопросы или проблемы, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли нужную татафу. Мы обязательно уточним вашу доставку."
+True,mixed,0.0,stationery_books,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""stationery_books"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,other,poor_quality,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,stationery_books,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""stationery_books"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы понимаем, что вы испытываете проблемы с доставкой. Мы стараемся сделать все возможное для вашего удобства. Если у вас возникнут еще вопросы или проблемы, пожалуйста, сообщите нам."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли нужный продукт. Мы рады, что вы нашли калькулятор сияқты. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам доставить товар."
+True,mixed,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,clothing_shoes,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли подходящий товар. Мы рады, что вы нашли нужный товар. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,appliances,wrong_item,delivery,ru,1,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.25,other,wrong_item,refund,ru,1,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""refund"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не то. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с возвратом."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понимаю, что вы испытываете трудности. Мы рады, что наш товар работает хорошо. Если у вас есть еще вопросы или нужна помощь, пожалуйста, не стесняйтесь обращаться."
+True,kk,0.25,clothing_shoes,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.75,electronics,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понимаю, что вы испытываете проблемы с электроникой. Мы рады, что вы нашли нас. Для вашего удобства, мы отправили ваш товар в течение одного дня. Если у вас возникнут еще вопросы или нужна помощь, пожалуйста, обратитесь к нам."
+True,mixed,0.0,clothing_shoes,damaged,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы очень рады, что вы нашли нас! Мы стараемся быть лучшими курьерами в городе. Если у вас возникнут еще вопросы или проблемы, не стесняйтесь обращаться. Мы всегда готовы помочь вам."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы забрались на доставку оригинальных татуировок. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не то количество товара. Мы рады, что вы нашли нужный товар. Если у вас возникнут еще вопросы или проблемы, пожалуйста, обратитесь к нам через форму обратной связи."
+True,ru,0.25,electronics,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы пожелаем вам удачи в покупке! Если вы столкнулись с проблемами, пожалуйста, обратитесь к нам для помощи."
+True,ru,0.5,other,wrong_item,delivery,ru,1,0,0,1,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не получили необходимые товары. Мы стараемся быть максимально точными, но иногда могут возникнуть ошибки. Если у вас есть дополнительные детали или подробности, пожалуйста, предоставьте их."
+True,mixed,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не ту татуирову. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,mixed,0.25,electronics,poor_quality,delivery,ru,1,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы позабудим, что вы не можете доставить товар. Мы можем помочь вам с доставкой."
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я могу помочь вам с доставкой. Пожалуйста, предоставьте номер заказа и фотографии для обработки."
+True,ru,0.5,other,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажи, пожалуйста, найдете что-нибудь другое."
+True,mixed,0.0,electronics,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли нужные детали. Мы рекомендуем обратиться к специалисту для получения необходимых услуг."
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,appliances,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.5,clothing_shoes,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.75,electronics,poor_quality,delivery,ru,1,1,0,1,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.0,other,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы не нашли нужные товарику. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам доставить товар."
+True,ru,0.25,food,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""food"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Корм жазу мүмкіндік берілди. Корм жазу маңызды көбүнчө көрсөтүү болгон."
+True,kk,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не то товар. Мы рады, что вы нашли его. Пожалуйста, пришлите номер заказа и фото, чтобы мы могли помочь вам с доставкой."
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я могу помочь вам с доставкой."
+True,ru,0.5,clothing_shoes,poor_quality,delivery,ru,1,0,0,1,"{""product"": ""clothing_shoes"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Мы рады кеңизімінде, бірақ көбүнчө көп көрсөтүү келген көптеген көп көрсөтүү көйгөн көрсөтүү көп көрсөтүү көйгөн көрсөтүү көйгөн көрсөтүү көйгөн көрсөтүү көйгөн к"
+True,ru,0.25,appliances,damaged,delivery,ru,0,0,0,1,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кран очень хлипкий, держатель для шланга из тонкого пластика, и соответственно не фиксируется вообще, пропускает воду из всех щелей. Гусак думала будет 40 см, оказалось 30 см. Деньги на ветер."
+True,mixed,0.0,other,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Кажиңіші, бірақ жазыңыз. Бул айтып алуға кеңес бермектерінде жазыңыз."
+True,ru,0.5,other,damaged,delivery,ru,0,1,0,1,"{""product"": ""other"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я понял. Мы рады, что вы испытываете проблемы с вашим столом. Мы всегда готовы помочь вам с этим. Если у вас возникнут еще вопросы или проблемы, пожалуйста, не стесняйтесь обращаться."
+True,mixed,0.0,clothing_shoes,wrong_item,delivery,ru,0,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,electronics,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""electronics"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,ru,0.25,other,poor_quality,delivery,ru,0,0,0,1,"{""product"": ""other"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Конечно, я могу помочь вам с доставкой. Пожалуйста, предоставьте номер заказа и фотографии, чтобы мы могли уточнить, как доставка будет выполнена."
+True,mixed,0.25,other,wrong_item,delivery,ru,0,1,0,0,"{""product"": ""other"", ""problem_type"": ""wrong_item"", ""customer_request"": ""delivery"", ""language"": ""ru""}
+Здравствуйте! Приносим извинения за то, что вы получили не то. Мы стараемся убедиться, что все товары соответствуют заявленным требованиям. Если у вас возникнут еще вопросы, пожалуйста, обратитесь к нам через наш сайт или по телефону."
+True,mixed,0.25,appliances,poor_quality,return,ru,1,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""poor_quality"", ""customer_request"": ""return"", ""language"": ""ru""}"
+True,mixed,0.0,stationery_books,poor_quality,delivery,ru,0,0,0,0,"{""product"": ""stationery_books"", ""problem_type"": ""poor_quality"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,mixed,0.0,appliances,damaged,delivery,ru,0,0,0,0,"{""product"": ""appliances"", ""problem_type"": ""damaged"", ""customer_request"": ""delivery"", ""language"": ""ru""}"
+True,kk,0.25,clothing_shoes,missing_part,delivery,ru,1,0,0,0,"{""product"": ""clothing_shoes"", ""problem_type"": ""missing_part"", ""customer_request"": ""delivery"", ""language"": ""ru""}"

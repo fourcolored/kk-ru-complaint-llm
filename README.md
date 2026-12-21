@@ -134,8 +134,8 @@ Hallucination H1–H3 by language (10 complaints each): LoRA ru 0.10 / kk 0.40 /
 ├── test.xlsx                    # held-out test split
 ├── halluc_to_label.xlsx         # sample replies for hallucination annotation
 ├── halluc_key.csv               # hallucination audit reference key
-├── preds_backup/                       # saved predictions for every reported metric
-└── adapters_backup/                    # LoRA / QLoRA adapter 
+├── preds_backup/                # saved predictions for every reported metric
+└── adapters_backup/             # LoRA / QLoRA adapter 
 ```
 
 ## How to reproduce
